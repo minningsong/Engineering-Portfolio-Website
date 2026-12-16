@@ -855,11 +855,27 @@ function initScrollCue() {
   update();
 }
 
+function initEmailProtection() {
+  const links = document.querySelectorAll("[data-contact-email]");
+  if (!links.length) return;
+  const u = [109, 105, 110, 110, 105, 110, 103, 115, 111, 110, 103, 50, 48, 48, 56];
+  const d = [103, 109, 97, 105, 108, 46, 99, 111, 109];
+  const decode = (arr) => String.fromCharCode(...arr);
+
+  links.forEach((link) => {
+    link.addEventListener("click", (e) => {
+      e.preventDefault();
+      window.location.href = `mailto:${decode(u)}@${decode(d)}`;
+    });
+  });
+}
+
 /* ==========================================================
    boot
    ========================================================== */
 initNameGlitch();
 initDinoToggle();
+initEmailProtection();
 renderProjectsGrid();
 initTabsAndNav();
 initScrollCue();
