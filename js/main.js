@@ -3,6 +3,28 @@
    ========================================================== */
 const PROJECTS = [
   {
+    id: "parcel",
+    year: "2026",
+    title: "parcel",
+    stack: "typescript / react / electron / capacitor / supabase / tailwind css",
+    thumb: "assets/img/parcel-preview.svg",
+    summary: "cross-platform file, screenshot, and clipboard sharing app for <strong>windows, android, and ios</strong> with <strong>end-to-end encryption</strong> and an automatic <strong>eduroam fallback</strong>.",
+    intro: "built this over winter break because phone link drained my battery and localsend/quick share didn't work on uwaterloo's eduroam wi-fi.",
+    bullets: [
+      { text: "transfers files, pasted screenshots (ctrl+v), and clipboard links at original quality with zero compression" },
+      { text: "encrypts everything client-side with aes-256-gcm using a key shared only across paired devices via one-time qr/link pairing" },
+      { text: "uses a hybrid transport: tries direct local lan first on home wi-fi, then falls back to an encrypted https/wss relay on supabase when campus firewalls block local discovery" },
+      { text: "packaged across web/pwa (ipad & phone), windows desktop (electron with system tray and local lan server), and android/ios (capacitor)" }
+    ],
+    links: [
+      { label: "live web app", href: "https://parcel-share-xi.vercel.app" },
+      { label: "github", href: "https://github.com/minningsong/Parcel" }
+    ],
+    media: [
+      { type: "image", src: "assets/img/parcel-preview.svg", caption: "parcel send interface — hybrid lan & encrypted relay" }
+    ]
+  },
+  {
     id: "chess-robot",
     year: "2026",
     title: "chess-playing physical robot",

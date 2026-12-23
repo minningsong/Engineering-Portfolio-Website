@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750">
+  <rect width="1200" height="750" fill="#020617"/>
+  <!-- Sidebar -->
+  <rect x="0" y="0" width="248" height="750" fill="#0f172a"/>
+  <line x1="248" y1="0" x2="248" y2="750" stroke="#1e293b" stroke-width="2"/>
+  <!-- Logo -->
+  <rect x="28" y="34" width="44" height="44" rx="12" fill="#14b8a6" fill-opacity="0.16" stroke="#14b8a6" stroke-opacity="0.4"/>
+  <g transform="translate(36 42) scale(0.055)" fill="none" stroke="#2dd4bf" stroke-width="32" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M136 196L256 128L376 196V332L256 400L136 332V196Z"/>
+    <path d="M136 196L256 264L376 196"/>
+    <path d="M256 264V400"/>
+  </g>
+  <text x="84" y="54" fill="#ffffff" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600">Parcel</text>
+  <text x="84" y="73" fill="#94a3b8" font-family="Inter, system-ui, sans-serif" font-size="12">Lossless · E2E Encrypted</text>
+
+  <!-- Nav items -->
+  <rect x="20" y="114" width="208" height="44" rx="12" fill="#14b8a6" fill-opacity="0.15" stroke="#14b8a6" stroke-opacity="0.35"/>
+  <text x="56" y="141" fill="#5eead4" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="500">Send</text>
+  <text x="56" y="196" fill="#94a3b8" font-family="Inter, system-ui, sans-serif" font-size="15">Receive</text>
+  <text x="56" y="250" fill="#94a3b8" font-family="Inter, system-ui, sans-serif" font-size="15">Clipboard</text>
+  <text x="56" y="304" fill="#94a3b8" font-family="Inter, system-ui, sans-serif" font-size="15">Devices</text>
+
+  <!-- Sidebar status card -->
+  <rect x="20" y="636" width="208" height="86" rx="12" fill="#020617" stroke="#1e293b"/>
+  <circle cx="206" cy="662" r="4.5" fill="#34d399"/>
+  <text x="36" y="666" fill="#cbd5e1" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="500">Hybrid Mode</text>
+  <text x="36" y="688" fill="#64748b" font-family="Inter, system-ui, sans-serif" font-size="11">LAN first, AES-256-GCM</text>
+  <text x="36" y="704" fill="#64748b" font-family="Inter, system-ui, sans-serif" font-size="11">HTTPS relay on eduroam</text>
+
+  <!-- Main Header -->
+  <text x="312" y="84" fill="#ffffff" font-family="Inter, system-ui, sans-serif" font-size="26" font-weight="600">Send Files &amp; Screenshots</text>
+  <text x="312" y="112" fill="#94a3b8" font-family="Inter, system-ui, sans-serif" font-size="14">Drop files, pick from disk, or press Ctrl+V to paste a screenshot.</text>
+  <rect x="936" y="62" width="202" height="32" rx="16" fill="#10b981" fill-opacity="0.12" stroke="#10b981" stroke-opacity="0.3"/>
+  <text x="958" y="83" fill="#6ee7b7" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="500">Lossless · AES-256-GCM</text>
+
+  <!-- Dropzone -->
+  <rect x="312" y="148" width="826" height="220" rx="20" fill="#0f172a" fill-opacity="0.55" stroke="#334155" stroke-width="2" stroke-dasharray="10 8"/>
+  <rect x="697" y="200" width="56" height="56" rx="16" fill="#1e293b"/>
+  <path d="M725 240V216M725 216L715 226M725 216L735 226" stroke="#2dd4bf" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="725" y="286" text-anchor="middle" fill="#e2e8f0" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="500">Click to select files or drag &amp; drop here</text>
+  <text x="725" y="312" text-anchor="middle" fill="#64748b" font-family="Inter, system-ui, sans-serif" font-size="13">PNG, JPG, PDF, ZIP, video — transferred byte-for-byte with zero compression</text>
+
+  <!-- Devices Grid -->
+  <text x="312" y="420" fill="#94a3b8" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="600" letter-spacing="1.2">DESTINATION</text>
+
+  <!-- Card 1 -->
+  <rect x="312" y="440" width="400" height="96" rx="18" fill="#14b8a6" fill-opacity="0.1" stroke="#14b8a6" stroke-opacity="0.55"/>
+  <rect x="334" y="464" width="48" height="48" rx="12" fill="#14b8a6" fill-opacity="0.2"/>
+  <text x="398" y="484" fill="#ffffff" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600">Pixel 6</text>
+  <text x="398" y="506" fill="#5eead4" font-family="Inter, system-ui, sans-serif" font-size="13">Online · Direct LAN</text>
+  <circle cx="684" cy="488" r="7" fill="#2dd4bf"/>
+
+  <!-- Card 2 -->
+  <rect x="738" y="440" width="400" height="96" rx="18" fill="#0f172a" stroke="#1e293b"/>
+  <rect x="760" y="464" width="48" height="48" rx="12" fill="#1e293b"/>
+  <text x="824" y="484" fill="#ffffff" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600">iPad</text>
+  <text x="824" y="506" fill="#38bdf8" font-family="Inter, system-ui, sans-serif" font-size="13">Online · Encrypted Relay</text>
+  <circle cx="1110" cy="488" r="7" fill="#334155"/>
+
+  <!-- Card 3 -->
+  <rect x="312" y="556" width="400" height="96" rx="18" fill="#0f172a" stroke="#1e293b"/>
+  <rect x="334" y="580" width="48" height="48" rx="12" fill="#1e293b"/>
+  <text x="398" y="600" fill="#ffffff" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600">Windows Laptop</text>
+  <text x="398" y="622" fill="#94a3b8" font-family="Inter, system-ui, sans-serif" font-size="13">This device · Tray + LAN Server</text>
+
+  <!-- Send Button -->
+  <rect x="1008" y="668" width="130" height="46" rx="12" fill="#14b8a6"/>
+  <text x="1073" y="697" text-anchor="middle" fill="#020617" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="600">Send</text>
+</svg>
