@@ -7,7 +7,7 @@ const PROJECTS = [
     year: "2026",
     title: "parcel",
     stack: "typescript / react / electron / capacitor / supabase / tailwind css",
-    thumb: "assets/img/parcel-preview.svg",
+    thumb: "assets/img/parcel-preview.png",
     summary: "cross-platform file, screenshot, and clipboard sharing app for <strong>windows, android, and ios</strong> with <strong>end-to-end encryption</strong> and an automatic <strong>eduroam fallback</strong>.",
     intro: "built this over winter break because phone link drained my battery and localsend/quick share didn't work on uwaterloo's eduroam wi-fi.",
     bullets: [
@@ -21,7 +21,7 @@ const PROJECTS = [
       { label: "github", href: "https://github.com/minningsong/Parcel" }
     ],
     media: [
-      { type: "image", src: "assets/img/parcel-preview.svg", caption: "parcel send interface — hybrid lan & encrypted relay" }
+      { type: "image", src: "assets/img/parcel-preview.png", caption: "parcel send interface (hybrid lan and encrypted relay)" }
     ]
   },
   {

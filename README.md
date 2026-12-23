@@ -6,11 +6,11 @@ I built this in plain HTML, CSS, and JavaScript (no frameworks or build step) to
 
 ## Structure
 
-- `index.html` — main page (about, projects, experience timeline, blog, and project modal)
-- `js/main.js` — project data, modal media viewer, and UI interactions
-- `js/wireframes.js` & `js/ascii-src.js` — interactive ASCII corner art
-- `css/style.css` — layout and styling
-- `assets/` — project photos, demo videos, schematics, BOMs, and resume
+- `index.html`: main page (about, projects, experience timeline, blog, and project modal)
+- `js/main.js`: project data, modal media viewer, and UI interactions
+- `js/wireframes.js` & `js/ascii-src.js`: interactive ASCII corner art
+- `css/style.css`: layout and styling
+- `assets/`: project photos, demo videos, schematics, BOMs, and resume
 
 ## Running locally
 
