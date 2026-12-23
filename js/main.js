@@ -17,7 +17,7 @@ const PROJECTS = [
       { text: "packaged across web/pwa (ipad & phone), windows desktop (electron with system tray and local lan server), and android/ios (capacitor)" }
     ],
     links: [
-      { label: "live web app", href: "https://parcel-share-xi.vercel.app" },
+      { label: "live web app", href: "https://parcel-share-app.vercel.app" },
       { label: "github", href: "https://github.com/minningsong/Parcel" }
     ],
     media: [
