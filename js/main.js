@@ -8,8 +8,8 @@ const PROJECTS = [
     title: "parcel",
     stack: "typescript / react / electron / capacitor / supabase / tailwind css",
     thumb: "assets/img/parcel-preview.png",
-    summary: "cross-platform file, screenshot, and clipboard sharing app for <strong>windows, android, and ios</strong> with <strong>end-to-end encryption</strong> and an automatic <strong>eduroam fallback</strong>.",
-    intro: "built this over winter break because phone link drained my battery and localsend/quick share didn't work on uwaterloo's eduroam wi-fi.",
+    summary: "cross-platform file, screenshot, and clipboard sharing app for <strong>windows, android, and ios</strong> with <strong>end-to-end encryption</strong> and an automatic <strong>restricted wi-fi fallback</strong>.",
+    intro: "built to replace clunky sharing workflows when tools like phone link drain battery and localsend or quick share get blocked on campus networks like eduroam.",
     bullets: [
       { text: "transfers files, pasted screenshots (ctrl+v), and clipboard links at original quality with zero compression" },
       { text: "encrypts everything client-side with aes-256-gcm using a key shared only across paired devices via one-time qr/link pairing" },
